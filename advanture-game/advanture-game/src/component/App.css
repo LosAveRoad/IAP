@@ -1,0 +1,39 @@
+/* 并排布局：让 Home 页面中的两个模块在一行显示，保持最简样式 */
+:root{
+  --primary: #007bff;
+  --s: 8px;
+  --m: 12px;
+  --l: 16px;
+}
+
+body {
+  margin: 0;
+}
+
+.page-container {
+  display: flex;
+  gap: 16px;
+}
+
+/* 让模块具备基础宽度，可按需调整 */
+.App-element {
+  flex: 1 1 0;
+}
+
+/* 简单的导航栏样式（可选）*/
+.nav-bar {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.nav-element {
+  text-decoration: none;
+}
+
+/* Utility class for centering text */
+.u-text-center {
+  text-align: center;
+}

@@ -1,0 +1,7 @@
+.task-list-container {
+  margin: var(--m);
+  gap: var(--m);
+  padding: var(--m);
+  border: 1px solid var(--primary);
+  min-height: 100px; /* Ensure container has height before content loads */
+}

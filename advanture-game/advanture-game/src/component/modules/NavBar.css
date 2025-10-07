@@ -1,0 +1,12 @@
+.nav-bar {
+    background-color: var(--primary);
+    margin: 0;
+    padding: var(--m);
+    display: flex;          /* 开启 flex 布局 */
+    justify-content: flex-start;  /* 子元素横向靠左对齐 */
+    align-items: center; 
+}
+
+.nav-element {
+  margin-right: 16px;     /* 每个元素之间的间距 */
+}

@@ -1,7 +1,7 @@
 import React from "react";
-import Intro from "./Intro.jsx";
-import Navbar from "./Navbar.jsx";
-import Post from "./Post.jsx";
+import Intro from "./components/Intro.jsx";
+import Navbar from "./components/Navbar.jsx";
+import Post from "./components/Post.jsx";
 
 const App = () => {
     return (

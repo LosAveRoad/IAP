@@ -28,3 +28,30 @@
 8. [练习](https://www.jschallenger.com/javascript-practice/)
 9. JavaScript Object：key: value，用逗号分隔，key 推荐不加引号
 10. array 的 `.map` 和 `.filter` 方法
+
+## React&JSX
+
+1. `import, export` 语法
+2. 两种信息存储方式：`prop` 和 `State`
+3. 写组件的 `JSX`（基本上是 HTML）[HTML-to-JSX](https://transform.tools/html-to-jsx)
+4. return `()` 里是 JSX，`{}` 可以解析 JS
+5. 组件同样是 Nested 的结构
+6. ![IPA](structure.png)
+7. class 命名规范：`App-container, Nav-container`，CSS 是全局作用的
+8. 使用 State 时，如 `const [s, setS] = useState(s0)`，要用 `setS` 更新 `s`，即 `setS(s+1)` 而非 `s = s+1`
+9. `onClick` 要接函数作为参数，如 `<buttom onClick = {setS}>`
+10. 如何决定数据作为哪一个层级的 `State`？
+    - 数据只能从上级给下级
+    - 下级之间不能直接传递数据
+11. Trigger-Render-Commit 流程，React 如何渲染网页
+    - Trigger 一般是 State 发生变化
+    - Render 重新渲染组件
+    - Commit 提交（vDOM => HTML DOM）
+12. 组件生命周期：Mounting, updating, Unmounting，参考
+    [React-Page122](https://docs.google.com/presentation/d/1A_TASDOC81vLoBSh9XyY8aFRWjoaXOWbnruVUAJO_y4/edit?slide=id.g32a634947bb_99_662#slide=id.g32a634947bb_99_662) - Mounting：组件第一次被挂载 - updating：组件 State 发生变化，被重新渲染 - Unmounting：组件被移除出 HTML DOM
+13. UseEffect：
+    - useState 的不足：更新 S 的时候，是更新的下一次重新渲染的 S。即在一个 local frame 中，S 是固定的。
+    - 在一个 update 的生命周期中，如果我们在更新 s 之后立刻要做什么，就需要用到 useEffect Hook
+    - 语法：![alt text](useStateSyntex-1.png)
+14. React Virtual DOM vs DOM
+15. [复习 React](weblab.is/react-guide)

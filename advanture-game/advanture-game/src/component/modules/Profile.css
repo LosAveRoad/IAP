@@ -1,0 +1,29 @@
+.profile-container {
+  /* display: flex; (Removed as per request) */
+  /* align-items: center; (Removed as per request) */
+  /* justify-content: center; (Removed as per request) */
+  margin: var(--m);
+  gap: var(--m);
+  padding: var(--m);
+  border: 1px solid var(--primary);
+}
+
+.profile-state-container {
+  display: flex;
+  flex-direction: row;
+  /* flex: 0 0 60%; (Removed to allow natural flow) */
+  gap: var(--m);
+  justify-content: center; /* Keep flex for horizontal alignment of items */
+}
+
+.profile-state-element {
+  flex: 0 0 auto;
+}
+
+.profile-image {
+  max-width: 60%;
+  height: auto;
+  align-self: center;
+  border-radius: 50%;
+  justify-content: center;
+}

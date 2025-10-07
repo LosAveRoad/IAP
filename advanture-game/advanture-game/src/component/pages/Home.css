@@ -1,0 +1,10 @@
+.Home-container {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start; /* Align items to the top */
+}
+
+.Home-element {
+  flex-basis: 0;
+  flex-grow: 1;
+}
